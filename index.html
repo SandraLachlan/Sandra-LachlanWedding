@@ -25,7 +25,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -281,7 +281,7 @@
           <div class="wedding-date-highlight">
             <div class="date-chip">
               <span class="chip-label">Celebration Festivities</span>
-              <span class="chip-main">17 — 21 February 2027</span>
+              <span class="chip-main">17, 20, 21 February 2027</span>
               <span class="chip-sub">Kochi, God's Own Country, Kerala</span>
             </div>
           </div>
@@ -508,25 +508,12 @@
                 </div>
               </div>
 
-              <!-- Dress Code & Color Palette -->
+              <!-- Dress Code -->
               <div class="event-info-block">
-                <div class="info-label">Attire &amp; Color Palettes:</div>
+                <div class="info-label">Attire:</div>
                 <div class="info-value">
-                  <!-- Haldi Color Palette Card -->
-                  <div class="palette-card-wrap">
-                    <span class="palette-subhead">Haldi Ceremony Palette:</span>
-                    <div class="palette-img-frame">
-                      <img src="assets/images/palette-haldi.jpg" onerror="this.onerror=null; this.src='assets/images/palette-haldi.svg';" alt="Haldi Ceremony Color Palette" class="palette-img" loading="lazy">
-                    </div>
-                    <span class="palette-caption-text">Sunshine yellows, auspicious turmerics, marigold oranges, and festive coral pinks</span>
-                  </div>
-
-                  <!-- Sangeet Celebration Colors -->
-                  <div class="sangeet-colors-wrap">
-                    <span class="palette-subhead">Sangeet Celebration:</span>
-                    <p class="sangeet-colors-text"><span class="placeholder-tag">Any Sort of Colors</span></p>
-                    <span class="info-sub">Feel free to wear any vibrant, joyful colors of your choice — kurtas, lehengas, sherwanis, or festive fusion wear for an energetic night of music and dancing!</span>
-                  </div>
+                  <span class="info-sub"><strong>Haldi:</strong> Sunshine yellows, auspicious turmerics, marigold oranges, and festive coral pinks.</span>
+                  <span class="info-sub"><strong>Sangeet:</strong> Any sort of vibrant, joyful colors — kurtas, lehengas, sherwanis, or festive fusion wear.</span>
                 </div>
               </div>
 
@@ -575,18 +562,11 @@
                 </div>
               </div>
 
-              <!-- Dress Code & Color Palette: Pastel Pink & Pastel Green -->
+              <!-- Dress Code -->
               <div class="event-info-block">
-                <div class="info-label">Attire &amp; Color Palette:</div>
+                <div class="info-label">Attire:</div>
                 <div class="info-value">
-                  <!-- Hindu Wedding Palette Card -->
-                  <div class="palette-card-wrap">
-                    <span class="palette-subhead">Hindu Wedding Palette:</span>
-                    <div class="palette-img-frame">
-                      <img src="assets/images/palette-hindu-wedding.jpg" onerror="this.onerror=null; this.src='assets/images/palette-hindu-wedding.svg';" alt="Hindu Wedding Color Palette" class="palette-img" loading="lazy">
-                    </div>
-                    <span class="palette-caption-text">Lotus flower aesthetic: Soft pastel pinks, pastel sage greens, soft mint, and Kerala Kasavu (cream &amp; gold zari)</span>
-                  </div>
+                  <span class="info-sub">Lotus flower aesthetic — soft pastel pinks, pastel sage greens, soft mint, and Kerala Kasavu (cream &amp; gold zari).</span>
                 </div>
               </div>
 
@@ -635,18 +615,11 @@
                 </div>
               </div>
 
-              <!-- Dress Code & Color Palette: Formal Evening or Elegant Indian -->
+              <!-- Dress Code -->
               <div class="event-info-block">
-                <div class="info-label">Attire &amp; Color Palette:</div>
+                <div class="info-label">Attire:</div>
                 <div class="info-value">
-                  <!-- Reception Palette Card -->
-                  <div class="palette-card-wrap">
-                    <span class="palette-subhead">Reception Color Palette:</span>
-                    <div class="palette-img-frame">
-                      <img src="assets/images/palette-reception.jpg" onerror="this.onerror=null; this.src='assets/images/palette-reception.svg';" alt="Wedding Reception Color Palette" class="palette-img" loading="lazy">
-                    </div>
-                    <span class="palette-caption-text">Formal evening wear, classic tuxedos/suits, evening gowns, champagne silks, or glamorous Indian silks</span>
-                  </div>
+                  <span class="info-sub">Formal evening wear, classic tuxedos/suits, evening gowns, champagne silks, or glamorous Indian silks.</span>
                 </div>
               </div>
 
@@ -814,32 +787,200 @@
         <!-- Category Filter Tabs -->
         <div class="gallery-filter-tabs" role="tablist" aria-label="Gallery Categories">
           <button class="gallery-tab active" data-filter="all" role="tab" aria-selected="true">All Moments</button>
-          <button class="gallery-tab" data-filter="portraits" role="tab" aria-selected="false">Couple Portraits</button>
-          <button class="gallery-tab" data-filter="attire" role="tab" aria-selected="false">Traditional Attire</button>
-          <button class="gallery-tab" data-filter="floral" role="tab" aria-selected="false">Floral &amp; Décor</button>
+          <button class="gallery-tab" data-filter="engagement" role="tab" aria-selected="false">Engagement</button>
           <button class="gallery-tab" data-filter="prewedding" role="tab" aria-selected="false">Pre-Wedding</button>
+          <button class="gallery-tab" data-filter="attire" role="tab" aria-selected="false">Traditional Attire</button>
         </div>
 
         <!-- Responsive Gallery Grid -->
         <div class="gallery-grid">
-          
-          <!-- Item 1: Couple Portrait -->
-          <figure class="gallery-item" data-category="portraits">
-            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Sandra &amp; Lachlan Couple Portrait">
-              <img src="assets/images/couple-portrait.svg" alt="Sandra &amp; Lachlan Couple Portrait" class="gallery-thumb" loading="lazy">
+
+          <!-- Engagement Photos (1-6) -->
+          <figure class="gallery-item" data-category="engagement">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Engagement Photo 1">
+              <img src="assets/images/engagement-1.jpg?v=2" alt="Sandra &amp; Lachlan Engagement Moment 1" class="gallery-thumb" loading="lazy" decoding="async">
               <div class="gallery-overlay">
                 <span class="overlay-icon">🔍</span>
-                <h4 class="overlay-title">Sandra &amp; Lachlan</h4>
-                <p class="overlay-caption">Couple Portrait • February 2027</p>
+                <h4 class="overlay-title">Engagement Moments</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
               </div>
             </div>
-            <figcaption class="gallery-caption-text">Sandra &amp; Lachlan — Together in Love</figcaption>
+            <figcaption class="gallery-caption-text">Engagement — Moment 1</figcaption>
           </figure>
 
-          <!-- Item 2: Traditional Attire -->
+          <figure class="gallery-item" data-category="engagement">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Engagement Photo 2">
+              <img src="assets/images/engagement-2.jpg?v=2" alt="Sandra &amp; Lachlan Engagement Moment 2" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Engagement Moments</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Engagement — Moment 2</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="engagement">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Engagement Photo 3">
+              <img src="assets/images/engagement-3.jpg?v=2" alt="Sandra &amp; Lachlan Engagement Moment 3" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Engagement Moments</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Engagement — Moment 3</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="engagement">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Engagement Photo 4">
+              <img src="assets/images/engagement-4.jpg?v=2" alt="Sandra &amp; Lachlan Engagement Moment 4" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Engagement Moments</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Engagement — Moment 4</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="engagement">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Engagement Photo 5">
+              <img src="assets/images/engagement-5.jpg?v=2" alt="Sandra &amp; Lachlan Engagement Moment 5" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Engagement Moments</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Engagement — Moment 5</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="engagement">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Engagement Photo 6">
+              <img src="assets/images/engagement-6.jpg?v=2" alt="Sandra &amp; Lachlan Engagement Moment 6" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Engagement Moments</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Engagement — Moment 6</figcaption>
+          </figure>
+
+          <!-- Pre-Wedding Photos (1-9) -->
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 1">
+              <img src="assets/images/prewedding-1.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 1" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 1</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 2">
+              <img src="assets/images/prewedding-2.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 2" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 2</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 3">
+              <img src="assets/images/prewedding-3.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 3" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 3</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 4">
+              <img src="assets/images/prewedding-4.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 4" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 4</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 5">
+              <img src="assets/images/prewedding-5.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 5" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 5</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 6">
+              <img src="assets/images/prewedding-6.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 6" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 6</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 7">
+              <img src="assets/images/prewedding-7.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 7" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 7</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 8">
+              <img src="assets/images/prewedding-8.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 8" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 8</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-category="prewedding">
+            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Photo 9">
+              <img src="assets/images/prewedding-9.jpg?v=2" alt="Sandra &amp; Lachlan Pre-Wedding Photo 9" class="gallery-thumb" loading="lazy" decoding="async">
+              <div class="gallery-overlay">
+                <span class="overlay-icon">🔍</span>
+                <h4 class="overlay-title">Pre-Wedding Memories</h4>
+                <p class="overlay-caption">Sandra &amp; Lachlan</p>
+              </div>
+            </div>
+            <figcaption class="gallery-caption-text">Pre-Wedding — Moment 9</figcaption>
+          </figure>
+
+          <!-- Traditional Attire -->
           <figure class="gallery-item" data-category="attire">
             <div class="gallery-frame" tabindex="0" role="button" aria-label="View Traditional Kasavu &amp; Silks">
-              <img src="assets/images/traditional-attire.svg" alt="Traditional Kerala Kasavu and Silks" class="gallery-thumb" loading="lazy">
+              <img src="assets/images/traditional-attire.svg" alt="Traditional Kerala Kasavu and Silks" class="gallery-thumb" loading="lazy" decoding="async">
               <div class="gallery-overlay">
                 <span class="overlay-icon">🔍</span>
                 <h4 class="overlay-title">Kasavu &amp; Heritage Silks</h4>
@@ -849,10 +990,10 @@
             <figcaption class="gallery-caption-text">Kerala Heritage Kasavu Attire</figcaption>
           </figure>
 
-          <!-- Item 3: Floral Mandap & Decor -->
+          <!-- Floral & Cultural Highlights (shown in All Moments) -->
           <figure class="gallery-item" data-category="floral">
             <div class="gallery-frame" tabindex="0" role="button" aria-label="View Floral Mandap &amp; Décor">
-              <img src="assets/images/floral-decor.svg" alt="Floral Mandap and Brass Urlis" class="gallery-thumb" loading="lazy">
+              <img src="assets/images/floral-decor.svg" alt="Floral Mandap and Brass Urlis" class="gallery-thumb" loading="lazy" decoding="async">
               <div class="gallery-overlay">
                 <span class="overlay-icon">🔍</span>
                 <h4 class="overlay-title">Lotus &amp; Jasmine Mandap</h4>
@@ -862,49 +1003,9 @@
             <figcaption class="gallery-caption-text">Sacred Lotus &amp; Jasmine Décor</figcaption>
           </figure>
 
-          <!-- Item 4: Pre-Wedding Serenade -->
-          <figure class="gallery-item" data-category="prewedding">
-            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Pre-Wedding Serenade">
-              <img src="assets/images/prewedding.svg" alt="Pre-Wedding Backwater Serenade" class="gallery-thumb" loading="lazy">
-              <div class="gallery-overlay">
-                <span class="overlay-icon">🔍</span>
-                <h4 class="overlay-title">Kumbalangi Serenade</h4>
-                <p class="overlay-caption">Sunset across tranquil backwaters</p>
-              </div>
-            </div>
-            <figcaption class="gallery-caption-text">Sunset Over Kumbalangi Backwaters</figcaption>
-          </figure>
-
-          <!-- Item 5: Haldi & Sangeet Celebration -->
-          <figure class="gallery-item" data-category="floral">
-            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Haldi &amp; Sangeet Décor">
-              <img src="assets/images/sangeet-celebration.svg" alt="Haldi and Sangeet Festivities" class="gallery-thumb" loading="lazy">
-              <div class="gallery-overlay">
-                <span class="overlay-icon">🔍</span>
-                <h4 class="overlay-title">Sangeet &amp; Haldi Vibes</h4>
-                <p class="overlay-caption">Marigold garlands &amp; joyful rhythms</p>
-              </div>
-            </div>
-            <figcaption class="gallery-caption-text">Vibrant Marigold &amp; Sangeet Lights</figcaption>
-          </figure>
-
-          <!-- Item 6: Kumbalangi Waterfront -->
-          <figure class="gallery-item" data-category="prewedding">
-            <div class="gallery-frame" tabindex="0" role="button" aria-label="View Kumbalangi Waterfront View">
-              <img src="assets/images/venue-kumbalangi.svg" alt="Kumbalangi Waterfront Scenic View" class="gallery-thumb" loading="lazy">
-              <div class="gallery-overlay">
-                <span class="overlay-icon">🔍</span>
-                <h4 class="overlay-title">Backwater Serenity</h4>
-                <p class="overlay-caption">Iconic Chinese fishing nets &amp; palms</p>
-              </div>
-            </div>
-            <figcaption class="gallery-caption-text">Chinese Fishing Nets at Sunset</figcaption>
-          </figure>
-
-          <!-- Item 7: Royal Indian Peacock & Sacred Lotus -->
           <figure class="gallery-item" data-category="floral">
             <div class="gallery-frame" tabindex="0" role="button" aria-label="View Sacred Lotus &amp; Royal Peacock Artwork">
-              <img src="assets/images/peacock-lotus.svg" alt="Sacred Lotus and Royal Peacock" class="gallery-thumb" loading="lazy">
+              <img src="assets/images/peacock-lotus.svg" alt="Sacred Lotus and Royal Peacock" class="gallery-thumb" loading="lazy" decoding="async">
               <div class="gallery-overlay">
                 <span class="overlay-icon">🔍</span>
                 <h4 class="overlay-title">Mayil &amp; Sacred Lotus</h4>
@@ -914,10 +1015,9 @@
             <figcaption class="gallery-caption-text">Sacred Lotus &amp; Royal Peacock</figcaption>
           </figure>
 
-          <!-- Item 8: Royal Swans in Harmony (Hamsa) -->
           <figure class="gallery-item" data-category="floral">
             <div class="gallery-frame" tabindex="0" role="button" aria-label="View Royal Swans in Harmony Artwork">
-              <img src="assets/images/swans-harmony.svg" alt="Royal Swans in Harmony on Lotus Pond" class="gallery-thumb" loading="lazy">
+              <img src="assets/images/swans-harmony.svg" alt="Royal Swans in Harmony on Lotus Pond" class="gallery-thumb" loading="lazy" decoding="async">
               <div class="gallery-overlay">
                 <span class="overlay-icon">🔍</span>
                 <h4 class="overlay-title">Hamsa &amp; Lotus Pond</h4>
@@ -927,16 +1027,6 @@
             <figcaption class="gallery-caption-text">Royal Swans in Harmony</figcaption>
           </figure>
 
-        </div>
-
-        <!-- Note on Replacing Images -->
-        <div class="gallery-guide-box">
-          <span class="guide-icon">💡</span>
-          <p>
-            <strong>Personalizing your gallery:</strong> You can easily replace these placeholder illustrations 
-            with your own high-resolution photographs by saving your photos inside <code>assets/images/</code> 
-            and updating the image paths in <code>index.html</code>. Full instructions are provided in <code>README.md</code>.
-          </p>
         </div>
 
       </div>
@@ -1153,7 +1243,7 @@
               <div class="faq-answer-inner">
                 <p>We welcome you to embrace both traditional Indian elegance and classic formal wear:</p>
                 <ul>
-                  <li><strong>Haldi Ceremony:</strong> Please refer to the Haldi color palette on the event card (joyful sunshine yellows, turmerics, marigold oranges, and festive coral pinks).</li>
+                  <li><strong>Haldi Ceremony:</strong> Joyful sunshine yellows, turmerics, marigold oranges, and festive coral pinks.</li>
                   <li><strong>Sangeet Celebration:</strong> Any sort of colors of your choice! Feel free to wear any vibrant, joyful colors and festive kurtas or lehengas.</li>
                   <li><strong>Traditional Hindu Wedding:</strong> Pastel pink and pastel green colors just like a lotus flower, as well as traditional Kerala Kasavu (cream and gold border sarees or mundu).</li>
                   <li><strong>Wedding Reception:</strong> Formal western suits, evening gowns, cocktail dresses, or glamorous Indian silks and fusion wear.</li>
@@ -1260,9 +1350,9 @@
         </button>
       </div>
 
-      <!-- Copyright & GitHub Pages Badge -->
+      <!-- Copyright -->
       <div class="footer-credit">
-        <p>Crafted with love for Sandra &amp; Lachlan • Ready for GitHub Pages Static Hosting</p>
+        <p>Crafted with love for Sandra &amp; Lachlan</p>
       </div>
 
     </div>
